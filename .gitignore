@@ -74,3 +74,36 @@ Testing/
 [Rr]elease/
 x64/
 x86/
+# Visual Studio per-user settings
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# IntelliSense and incremental build caches
+ipch/
+*.ipch
+*.VC.db
+*.VC.db-shm
+*.VC.db-wal
+*.VC.VC.opendb
+*.sdf
+*.opensdf
+*.tlog
+*.lastbuildstate
+*.idb
+*.iobj
+*.ipdb
+*.pchast
+*.opendb
+*.cache
+
+# Additional build output directories
+[Bb]in/
+[Oo]bj/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+# Editor temporary files
+*~
+*.swx
