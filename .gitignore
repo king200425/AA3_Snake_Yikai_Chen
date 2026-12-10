@@ -66,3 +66,11 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# Visual Studio local settings and build output
+.vs/
+*.vcxproj.user
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
